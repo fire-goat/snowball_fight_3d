@@ -1,0 +1,17 @@
+{
+  "name": "Снежная Битва 3D — Ледяной Побег",
+  "short_name": "Снежная Битва 3D",
+  "description": "3D-лабиринт со снеговиком и стаей пингвинов: замораживай, собирай реликвии, успей до метели.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#10203a",
+  "theme_color": "#10203a",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
